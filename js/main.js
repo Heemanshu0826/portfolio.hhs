@@ -51,10 +51,11 @@ document.addEventListener('DOMContentLoaded', () => {
   if (typedTarget) {
     const words = [
       'AI & Machine Learning Engineer',
-      'Freelance AI Specialist (4 Mo. Exp)',
+      'Freelance AI/ML & Web Developer',
+      'Shopify & Responsive Web Solutions',
       'Vision Transformers & Deep Learning',
       'Generative AI & LLM Systems',
-      'End-to-End AI Model Deployment'
+      'Flask & FastAPI Backend Deployment'
     ];
     let wordIdx = 0;
     let charIdx = 0;
@@ -162,7 +163,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // -------------------------------------------------------------
   // 4. PROJECT FILTER TABS
   // -------------------------------------------------------------
-  const filterBtns = document.querySelectorAll('.filter-btn');
+  const filterBtns = document.querySelectorAll('.filter-btn:not(.cert-filter-btn)');
   const projectCards = document.querySelectorAll('.project-card');
 
   filterBtns.forEach((btn) => {
